@@ -1,0 +1,30 @@
+.movie-details {
+    background-color: #607de8; /* bleu foncé pro */
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;         /* centre horizontal */
+    justify-content: flex-start; /* ou center si tu veux tout centré verticalement */
+    padding: 40px 20px;
+    box-sizing: border-box;
+}
+
+h1 {
+    text-align: center;
+    color: azure;
+    margin-bottom: 30px;
+    font-size: 2rem;
+    font-family: "Poppins", sans-serif;
+}
+
+iframe {
+    border: none;
+    border-radius: 12px;
+    width: 80%;        /* responsive */
+    max-width: 800px;  /* limite */
+    height: 450px;     /* hauteur standard vidéo */
+    display: block;
+    margin: 0 auto;    /* centre au cas où */
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
